@@ -1,0 +1,6 @@
+out/
+dist/
+submissions/
+data/server.p12
+*.log
+.DS_Store

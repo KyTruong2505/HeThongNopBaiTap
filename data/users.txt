@@ -1,0 +1,6 @@
+# Danh sách sinh viên:  mssv|họ tên|sha256(mssv:matkhau)
+# Tạo dòng mới:  java -jar dist/server.jar --hash <mssv> <matkhau>
+# Tài khoản mẫu dưới đây đều có mật khẩu: 123456
+SV001|Nguyễn Văn An|1f0f9138ec5ea830615b610584bd3102a09e6e66383dc2069449439e075707a8
+SV002|Trần Thị Bình|1b3352f31bca944d9d3c64d4ab559d4cd5d2a42f3583f5a18acf4f2ebdea30c4
+SV003|Lê Hoàng Cường|d8c20e15c6bc2fdf94f182db14c930ec3fc322c87d2febd0c114253aa7f56d00

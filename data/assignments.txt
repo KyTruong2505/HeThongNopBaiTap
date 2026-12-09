@@ -1,0 +1,6 @@
+# Danh sách bài tập:  mã|tên bài|hạn nộp (yyyy-MM-dd HH:mm)|định dạng cho phép|dung lượng tối đa (MB)|mô tả
+# Sửa tệp này rồi gõ "reload" trên console server để cập nhật mà không cần khởi động lại.
+BT01|Bài 1 - Lập trình socket TCP|2026-12-31 23:59|pdf,docx|5|Viết chương trình chat client-server dùng TCP. Nộp báo cáo (PDF hoặc Word) gồm mã nguồn và ảnh chụp kết quả.
+BT02|Bài 2 - Lập trình socket UDP|2026-11-01 23:59|pdf,docx|5|Bài này đã hết hạn - dùng để kiểm tra chức năng chặn nộp quá hạn.
+BT03|Bài 3 - Đồ án nhóm|2027-01-15 17:00|zip,rar,7z|20|Nén toàn bộ mã nguồn + báo cáo thành 1 tệp. Đặt tên: MSSV_HoTen.zip
+BT04|Bài 4 - Mã nguồn Java|2026-12-20 23:59|java,txt|0.5|Nộp trực tiếp tệp .java của lớp chính.
